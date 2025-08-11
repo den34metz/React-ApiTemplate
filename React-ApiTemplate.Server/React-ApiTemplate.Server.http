@@ -1,0 +1,6 @@
+@React_ApiTemplate.Server_HostAddress = http://localhost:5058
+
+GET {{React_ApiTemplate.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

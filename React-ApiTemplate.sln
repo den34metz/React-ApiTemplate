@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "react-apitemplate.client", "react-apitemplate.client\react-apitemplate.client.esproj", "{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "React-ApiTemplate.Server", "React-ApiTemplate.Server\React-ApiTemplate.Server.csproj", "{F068E08E-7265-4970-AD82-736F5751DFB2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE14EE84-F7FA-E4CF-E0BC-1AF704350ECD}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{F068E08E-7265-4970-AD82-736F5751DFB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F068E08E-7265-4970-AD82-736F5751DFB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F068E08E-7265-4970-AD82-736F5751DFB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F068E08E-7265-4970-AD82-736F5751DFB2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {53A7C6BA-3A9A-4ACE-A7E2-AB53B62443F8}
+	EndGlobalSection
+EndGlobal
