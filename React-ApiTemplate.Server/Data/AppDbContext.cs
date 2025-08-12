@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using React_ApiTemplate.Server.Models;
 
 namespace React_ApiTemplate.Server.Data
 {
@@ -9,7 +10,10 @@ namespace React_ApiTemplate.Server.Data
 
       }
       //Add your model/table set
-      //public DbSet<> MyProperty { get; set; };
+      public DbSet<UserInfo>  User{ get; set; }
+      public DbSet<UserAddress> UserAddresses { get; set; }
+      public DbSet<CityCode> CityCodes{ get; set; }
+      public DbSet<StateCode> StateCodes{ get; set; }
    }
 }
 
