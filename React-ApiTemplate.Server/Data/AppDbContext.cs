@@ -10,10 +10,11 @@ namespace React_ApiTemplate.Server.Data
 
       }
       //Add your model/table set
-      public DbSet<UserInfo>  User{ get; set; }
+      public DbSet<UserInfo>  Users { get; set; }
       public DbSet<UserAddress> UserAddresses { get; set; }
       public DbSet<CityCode> CityCodes{ get; set; }
       public DbSet<StateCode> StateCodes{ get; set; }
+      public DbSet<LoginDetails> LoginDetails{ get; set; }
    }
 }
 
